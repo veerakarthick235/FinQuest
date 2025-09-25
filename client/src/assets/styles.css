@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fc;
+  color: #4f5d75;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Header Styles */
+.app-header {
+  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
+  padding: 1.5rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2.5rem;
+  border: 1px solid #e7eaf3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-main h1 {
+  color: #2d3748;
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+.header-main p {
+    margin: 0;
+    color: #718096;
+}
+
+.user-points {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  color: #ff8f00;
+  padding: 0.5rem 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #ffcc80;
+}
+
+.user-points span {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.user-points p {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 0.7rem;
+}
+
+.header-right-panel {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Badges & Dashboard Shared */
+.badges-section, .quest-card, .auth-form {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(149, 157, 165, 0.1);
+    border: 1px solid #e7eaf3;
+    transition: all 0.3s ease;
+}
+.badges-section h2 {
+    margin-top: 0;
+    text-align: center;
+    color: #2d3748;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* Badges Section */
+.badges-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+}
+
+.badges-container {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #f8faff;
+  padding: 0.8rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+.badge-icon { font-size: 2.5rem; }
+.badge-info strong { display: block; color: #2d3748; font-weight: 600; }
+.badge-info p { margin: 0; font-size: 0.9rem; color: #718096; }
+
+
+/* Filter Buttons */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter-buttons button {
+  background-color: #fff;
+  border: 2px solid #e2e8f0;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  color: #4a5568;
+}
+
+.filter-buttons button:hover {
+  transform: translateY(-2px);
+  border-color: #a0aec0;
+}
+
+.filter-buttons button.active {
+  background: linear-gradient(135deg, #4299e1, #3182ce);
+  color: white;
+  border-color: #3182ce;
+  box-shadow: 0 4px 12px rgba(66, 153, 225, 0.3);
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.quest-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(149, 157, 165, 0.2);
+}
+.quest-card h3 { margin-top: 0; color: #2d3748; }
+.quest-card p { flex-grow: 1; color: #718096; }
+
+.level-badge {
+  font-weight: 700;
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  align-self: flex-start;
+}
+.level-1 { background-color: #c6f6d5; color: #2f855a; }
+.level-2 { background-color: #fed7a7; color: #b7791f; }
+.level-3 { background-color: #fed7d7; color: #c53030; }
+
+
+/* Quest Page Layout */
+.quest-container {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.quest-sidebar {
+    flex: 0 0 220px;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(149, 157, 165, 0.1);
+    position: sticky;
+    top: 2rem;
+}
+.quest-sidebar h3 {
+    margin-top: 0;
+    text-align: center;
+    color: #2d3748;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.8rem;
+}
+.sidebar-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.8rem;
+}
+.sidebar-item {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #f1f5f9;
+    color: #4a5568;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.sidebar-item:hover {
+    transform: scale(1.1);
+}
+.sidebar-item.current {
+    background: #4299e1;
+    color: white;
+    border: 2px solid #2b6cb0;
+}
+.sidebar-item.correct {
+    background: #48bb78;
+    color: white;
+}
+.sidebar-item.incorrect {
+    background: #f56565;
+    color: white;
+}
+
+
+.quest-main {
+    flex-grow: 1;
+    background: #fff;
+    padding: 2rem 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(149, 157, 165, 0.1);
+}
+
+.progress-bar { width: 100%; background-color: #e2e8f0; border-radius: 10px; height: 12px; margin-bottom: 1rem; }
+.progress-bar-inner { height: 100%; background: linear-gradient(90deg, #68d391, #38a169); border-radius: 10px; transition: width 0.4s ease-in-out; }
+
+.quest-main h2 { color: #2d3748; text-align: center; font-weight: 700; }
+.question-counter { text-align: center; font-weight: 500; color: #a0aec0; margin-bottom: 2rem; }
+.question-block { margin: 2rem 0; }
+.question-block h4 { font-size: 1.4rem; font-weight: 600; color: #2d3748; }
+
+.answer-options button.answer-btn {
+  display: block; width: 100%; padding: 1rem; margin-top: 1rem;
+  border: 2px solid #e2e8f0; border-radius: 12px; background-color: #fff; cursor: pointer;
+  text-align: left; font-size: 1rem; font-weight: 500; transition: all 0.2s;
+}
+.answer-options button.answer-btn:hover:not(:disabled) { border-color: #4299e1; background-color: #ebf8ff; transform: translateX(5px); }
+.answer-options button.answer-btn:disabled { cursor: not-allowed; }
+
+.answer-options button.answer-btn.correct { border-color: #48bb78; background-color: #f0fff4; font-weight: 600; }
+.answer-options button.answer-btn.incorrect { border-color: #f56565; background-color: #fff5f5; font-weight: 600; }
+.answer-options button.answer-btn.disabled { opacity: 0.6; }
+
+
+.feedback-section { margin-top: 2rem; text-align: right; }
+
+.primary-button {
+  background: linear-gradient(135deg, #4299e1, #3182ce);
+  color: white; border: none; padding: 0.8rem 2rem; border-radius: 12px;
+  font-size: 1rem; font-weight: 600; cursor: pointer;
+  transition: all 0.3s; box-shadow: 0 4px 12px rgba(66, 153, 225, 0.3);
+}
+
+.primary-button:hover { transform: translateY(-3px); box-shadow: 0 7px 14px rgba(66, 153, 225, 0.4); }
+
+/* Result Screen */
+.result-screen { text-align: center; }
+.result-score { font-size: 1.8rem; font-weight: 700; color: #2d3748; }
+.result-message { font-size: 1.2rem; color: #718096; }
+
+
+/* Auth Form Styles */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.auth-form {
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #2d3748;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #718096;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    background-color: #f8faff;
+    color: #2d3748;
+    font-size: 1rem;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #718096;
+}
+
+.auth-switch a {
+    color: #3182ce;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Logout Button */
+.logout-button {
+  background-color: #e53e3e;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-button:hover {
+    background-color: #c53030;
+}
