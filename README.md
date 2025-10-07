@@ -69,4 +69,12 @@ To get a local copy up and running, follow these simple steps.
 
 ---
 
-This `README` will give the hackathon judges a fantastic overview of your project. Best of luck in the competition!
+## This is just the beginning of the journey! We have a clear roadmap for the future of FinQuest:
+
+Dynamic Badges & Leaderboards: Implement the backend logic to automatically award badges and create a global leaderboard where users can compete based on their points.
+
+Personalized Learning Paths: Suggest new quests to users based on the topics they struggle with or excel at.
+
+Social Features: Allow users to challenge their friends to specific quests and share their achievements.
+
+Native Mobile App: Develop a mobile version of FinQuest for learning on the go
